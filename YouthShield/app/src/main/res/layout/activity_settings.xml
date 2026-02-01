@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/gray_light">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Settings"
+            android:textSize="28sp"
+            android:textColor="@color/text_primary"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Accessibility Service Status -->
+        <TextView
+            android:id="@+id/accessibility_status"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Accessibility Service: UNKNOWN"
+            android:textSize="16sp"
+            android:textColor="@color/text_secondary"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/open_accessibility_button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Open Accessibility Settings"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Blocking Toggle -->
+        <com.google.android.material.switchmaterial.SwitchMaterial
+            android:id="@+id/blocking_switch"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Enable Blocking"
+            android:textSize="16sp"
+            android:padding="8dp"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Hide Icon Toggle -->
+        <com.google.android.material.switchmaterial.SwitchMaterial
+            android:id="@+id/hide_icon_switch"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Hide App Icon"
+            android:textSize="16sp"
+            android:padding="8dp"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Start Service -->
+        <Button
+            android:id="@+id/start_service_button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Start Protection Service"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Help Text -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Note: After hiding the icon, you can reopen this app via:\nadb shell am start -n com.youthshield.app/.ui.PinEntryActivity"
+            android:textSize="12sp"
+            android:textColor="@color/text_secondary"
+            android:layout_marginTop="16dp" />
+
+    </LinearLayout>
+</ScrollView>
