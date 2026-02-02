@@ -1,0 +1,12 @@
+title: YouthShield Dev Blog
+description: 자녀 스마트폰 유튜브 제어 앱 개발 일지
+remote_theme: pages-themes/minimal@v0.2.0
+plugins:
+  - jekyll-remote-theme
+
+permalink: /blog/:year/:month/:day/:title/
+markdown: kramdown
+
+author: kjoh94
+github_username: kjoh94
+baseurl: /youthshield
